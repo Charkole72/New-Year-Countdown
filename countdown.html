@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown | 2026</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⏳</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <audio id="countAudio" preload="auto">
+    <source src="countsound.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="myAudio" preload="auto">
+    <source src="sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="container">
+        <h1 id="headline">Time Remaining</h1>
+        
+        <div class="counting">
+            <div class="count"><span id="day">00</span> Days</div>
+            <div class="count"><span id="hrs">00</span> Hours</div>
+            <div class="count"><span id="min">00</span> Minutes</div>
+            <div class="count"><span id="sec">00</span> Seconds</div>
+        </div>
+
+        <div class="nav-links">
+            <button onclick="window.location.href='index.html'">Back Home</button>
+            <button onclick="window.location.href='info.html'">Event Info</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
